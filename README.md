@@ -1,54 +1,106 @@
-## Hi there 👋 I'm Ilham
 
-I'm a Fullstack Developer with a passion for building scalable web applications using modern technologies.  
-I recently completed a YH (Higher Vocational Education) in Java Development, where I gained hands-on experience in both frontend and backend development.
+# Ilham Feysel
 
-## 🛠️ Tech Stack
+Full-Stack Developer focused on building modern web applications with Java, Spring Boot, React, and JavaScript.
 
-**Languages & Frameworks**  
-- ☕ Java, TypeScript, JavaScript  
-- 🧱 Spring Boot, React, Next.js, Node.js  
-- 🖥️ HTML, CSS  
+I am a Java Developer graduate from Teknikhögskolan in Gothenburg, Sweden. I enjoy working across the full stack, from designing REST APIs and backend architecture to building responsive frontend interfaces.
 
-**Tools & Platforms**  
-- 🔧 Git, GitHub, Postman  
-- 🐳 Basic knowledge of Docker  
-- 🧪 Testing: JUnit (Java), basic React Testing
+My recent work includes developing and deploying a full-stack Job Application Tracker with authentication, MongoDB, a React dashboard, and a Spring Boot REST API.
 
-## 🚀 Projects
+## Tech Stack
 
-Here are some of the projects I’ve worked on during my studies and personal learning:
+**Backend**
 
-### 🔹 Health Care Appointment App  
+Java 17 · Spring Boot · Spring Security · REST APIs · Node.js · Express.js
 
-A fullstack web application built as part of a group project during my YH Java Developer education.  
-The system enables patients to book, cancel, and manage appointments, while healthcare providers can manage availability and schedules.  
-Includes user authentication, role-based dashboards (admin, patient, doctor), and secure data handling.
+**Frontend**
 
-🔗 [Frontend](https://github.com/Ilhamfeysel/Healthcare-FrontEnd) • [Backend](https://github.com/Ilhamfeysel/Healthcare-BackEnd)
+React · JavaScript · TypeScript · Next.js · HTML · CSS
 
-### 🔹 StilGalleriet  
-An online marketplace simulation for second-hand clothes, built as part of my YH education. Features include user accounts, ads, orders, reviews, and authentication.
- 
-**Backend Tech:** Java 17, Spring Boot, MongoDB, Spring Security, Maven  
-**Frontend Tech:** React, Vite, JavaScript, HTML/CSS, Axios, React Router, Bootstrap, React Bootstrap, Font Awesome  
-**Tools:** IntelliJ, VS Code, Postman, Git, GitHub  
-🔗 [Frontend](https://github.com/Ilhamfeysel/StilGalleriet) • [Backend](https://github.com/gholamimohsen/StilGalleriet)
+**Databases**
 
-### 🔹 Klarr 2.0 – School Management Platform  
-A fullstack web platform designed to support school and classroom management. Developed as part of a team project, the system enables user authentication, course management, and role-based access for students, teachers, and admins.
+MongoDB · PostgreSQL · MySQL
 
-**Backend Tech:** Node.js, Express.js, MongoDB, Mongoose, JWT, Docker  
-**Frontend Tech:** Next.js, React, Docker
+**Tools**
 
-**Key Features:** Secure login, student dashboard, teacher tools, responsive design  
-**Tools:** Git, GitHub, Postman, VS Code, Docker  
-🔗 [Frontend](https://github.com/Klarrpunktse/klarr2.0-client) • [Backend](https://github.com/Klarrpunktse/klarr2.0-server)
+Git · GitHub · Maven · Postman · Docker · Railway
 
+**Testing**
 
-## 📫 Contact
+JUnit · TDD · Basic React Testing
 
-- 📧 Email: Ilhamfeysel@gmail.com  
-- 💼 LinkedIn: www.linkedin.com/in/ilhamfeysel 
-- 💻 GitHub: https://github.com/Ilhamfeysel
+---
 
+## Featured Projects
+
+### Job Application Tracker
+
+A full-stack application for managing and tracking job applications throughout the recruitment process.
+
+The application includes secure user authentication, a responsive dashboard, application statistics, search and filtering, document management, and a Kanban-based application workflow.
+
+**Backend:** Java, Spring Boot, Spring Security, JWT, MongoDB, Maven  
+**Frontend:** React, JavaScript, Vite, Axios, React Router  
+**Deployment:** Railway
+
+[Frontend Repository](https://github.com/Ilhamfeysel/job-application-tracker-Frontend) · [Backend Repository](https://github.com/Ilhamfeysel/job-application-tracker-Backend-)
+
+---
+
+### Healthcare Appointment System
+
+A full-stack healthcare appointment management application developed as a group project during my Java Developer education.
+
+Patients can manage appointments while healthcare providers manage schedules and availability. The application includes authentication and role-based functionality for patients, doctors, and administrators.
+
+**Backend:** Java, Spring Boot, Spring Security, MongoDB  
+**Frontend:** React, JavaScript  
+**Testing & Tools:** JUnit, Git, GitHub, Postman
+
+[Frontend Repository](https://github.com/Ilhamfeysel/Healthcare-FrontEnd) · [Backend Repository](https://github.com/Ilhamfeysel/Healthcare-BackEnd)
+
+---
+
+### Klarr 2.0
+
+A school management platform developed during my internship as part of a development team.
+
+I worked with functionality related to classroom quizzes, student progress, course management, authentication, and backend APIs.
+
+**Backend:** Node.js, Express.js, MongoDB, Mongoose, JWT  
+**Frontend:** Next.js, React  
+**Tools:** Docker, Git, GitHub, Postman
+
+[Frontend Repository](https://github.com/Klarrpunktse/klarr2.0-client) · [Backend Repository](https://github.com/Klarrpunktse/klarr2.0-server)
+
+---
+
+### StilGalleriet
+
+A full-stack marketplace application for second-hand clothing developed as part of my Java Developer education.
+
+The application includes user accounts, advertisements, orders, reviews, and authentication.
+
+**Backend:** Java 17, Spring Boot, Spring Security, MongoDB, Maven  
+**Frontend:** React, Vite, JavaScript, Axios, React Router
+
+[Frontend Repository](https://github.com/Ilhamfeysel/StilGalleriet) · [Backend Repository](https://github.com/gholamimohsen/StilGalleriet)
+
+---
+
+## What I'm Working On
+
+I am continuing to strengthen my skills in:
+
+- Java and Spring Boot backend development
+- React and modern frontend development
+- REST API design
+- Testing and clean application architecture
+- Deployment and CI/CD
+- Building production-ready full-stack applications
+
+## Contact
+
+**LinkedIn:** [linkedin.com/in/ilhamfeysel](https://www.linkedin.com/in/ilhamfeysel)  
+**Email:** [Ilhamfeysel@gmail.com](mailto:Ilhamfeysel@gmail.com)  
+**GitHub:** [github.com/Ilhamfeysel](https://github.com/Ilhamfeysel)
